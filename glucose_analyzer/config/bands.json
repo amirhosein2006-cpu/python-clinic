@@ -1,0 +1,8 @@
+{
+  "unit": "mg/dL",
+  "bands": [
+    { "name": "low", "min": null, "max": 70, "inclusive_max": false },
+    { "name": "target", "min": 70, "max": 180, "inclusive_max": true },
+    { "name": "high", "min": 180, "max": null, "inclusive_max": false }
+  ]
+}

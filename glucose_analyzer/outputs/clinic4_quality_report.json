@@ -1,0 +1,9 @@
+{
+  "total_rows": 322,
+  "duplicates": 2,
+  "empty_values": 2,
+  "malformed_values": 2,
+  "impossible_values": 3,
+  "invalid_dates": 1,
+  "unit_mismatch": 1
+}
